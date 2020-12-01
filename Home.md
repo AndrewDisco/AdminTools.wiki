@@ -26,4 +26,5 @@ You also get some cool perks for doing that while helping us to maintain this pl
 ![](https://proxy.spigotmc.org/cde334222673fab6481d0c33532e32b7bf5320c0?url=http%3A%2F%2Fi.imgur.com%2FGZ3Vy3j.png)
 
 Discord: AndrewInnit#0508
+
 Resource link: https://www.spigotmc.org/resources/admin-tools.85427/
